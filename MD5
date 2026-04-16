@@ -1,0 +1,11 @@
+baed944b2443fe045b21626c235f1f84 *DESCRIPTION
+92c06799799255cc9551e657c8c089a3 *LICENSE
+11d11879a499059fa7fce2de4c84062e *NAMESPACE
+20907069e3c7b021363d652331e6d710 *R/data.R
+7134832aca8ffd90b1f62f28140974fc *build/vignette.rds
+b419644447a082a2e63c3d218eebbcf4 *data/roro_routes.rda
+af8cc73d44c6f15eb2897e16961e4841 *inst/doc/roroph_guide.R
+f83d8b6c6aef3eaee66ce1b1053dcbde *inst/doc/roroph_guide.Rmd
+8084befa4356bf962ca8774b562e7213 *inst/doc/roroph_guide.html
+1c3c74fbbbeaaf37500291ee70133b6f *man/roro_routes.Rd
+f83d8b6c6aef3eaee66ce1b1053dcbde *vignettes/roroph_guide.Rmd
